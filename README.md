@@ -8,8 +8,7 @@ Created as an independent educational project by Satkaran Singh. It is not affil
 
 ## 🌐 Live Demo
 
-[View E-commerce UI Demo](https://satkaran-singh.github.io/Amazon-UI-Clone/)
-
+[View E-commerce UI Demo](https://satkaran-singh.github.io/E-Commerce-UI-Clone/)
 ## 📸 Screenshots
 
 ### Homepage
