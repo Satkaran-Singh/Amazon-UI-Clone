@@ -1,31 +1,35 @@
-# Amazon UI Clone
+# E-commerce UI Demo
 
-A responsive Amazon homepage UI clone built using HTML and CSS. This project recreates the look and layout of Amazon's homepage for frontend development practice.
+A responsive e-commerce website interface built using HTML and CSS.
+
+This project demonstrates frontend development skills through a clean navigation bar, search interface, product category cards, hero section, and responsive layout.
+
+Created as an independent educational project by Satkaran Singh. It is not affiliated with or endorsed by any commercial brand.
 
 ## 🌐 Live Demo
 
-[View Amazon UI Clone](https://satkaran-singh.github.io/Amazon-UI-Clone/)
+[View E-commerce UI Demo](https://satkaran-singh.github.io/Amazon-UI-Clone/)
 
 ## 📸 Screenshots
 
 ### Homepage
-![Amazon Homepage](screenshots/homepage.png)
+![E-commerce Homepage](screenshots/homepage.png)
 
 ### Product Section
-![Amazon Products](screenshots/products.png)
+![Product Categories](screenshots/products.png)
 
 ### Footer
-![Amazon Footer](screenshots/footer.png)
+![Website Footer](screenshots/footer.png)
 
 ## ✨ Features
 
-- Amazon-inspired navigation bar
-- Search bar UI
+- Responsive navigation bar
+- Search bar interface
 - Hero banner section
-- Product category cards
-- Footer with multiple link sections
+- Eight product category cards
+- Multi-section footer
 - Responsive layout for desktop, tablet, and mobile
-- Amazon SVG logo and favicon
+- Custom favicon and personal branding
 - Hover and focus effects
 
 ## 🛠️ Technologies Used
@@ -38,12 +42,11 @@ A responsive Amazon homepage UI clone built using HTML and CSS. This project rec
 ## 📁 Project Structure
 
 ```text
-Amazon/
+E-commerce-UI-Demo/
 │
 ├── index.html
 ├── style.css
-├── amazon_logo.svg
-├── amazon_logo.png
+├── favicon.svg
 ├── hero_image.jpg
 ├── box1_image.jpg
 ├── box2_image.jpg
@@ -65,7 +68,7 @@ Amazon/
 1. Clone this repository:
 
    ```bash
-   git clone https://github.com Satkaran-Singh/Amazon-UI-Clone.git
+   git clone https://github.com/Satkaran-Singh/Amazon-UI-Clone.git
    ```
 
 2. Open the project folder.
@@ -74,9 +77,11 @@ Amazon/
 
 ## 📝 Note
 
-This is a frontend UI clone created for learning and practice purposes. Search, cart, account, and product interactions are visual elements and do not include backend functionality.
+This is an independent frontend educational project created for learning and practice.
 
-This project is not affiliated with or endorsed by Amazon.
+Search, cart, and navigation elements are primarily visual UI components and do not include backend functionality.
+
+The project is not affiliated with or endorsed by any commercial brand.
 
 ---
 
