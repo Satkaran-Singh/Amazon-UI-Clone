@@ -350,3 +350,26 @@ ul a:hover {
         text-decoration: underline;
     }
 }
+
+.demo-notice {
+    background-color: #fff3cd;
+    color: #664d03;
+    text-align: center;
+    padding: 12px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.brand-name {
+    width: 50px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border: 2px solid white;
+    border-radius: 8px;
+}
