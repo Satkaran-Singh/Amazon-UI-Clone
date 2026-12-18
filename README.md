@@ -2,6 +2,10 @@
 
 A responsive Amazon homepage UI clone built using HTML and CSS. This project recreates the look and layout of Amazon's homepage for frontend development practice.
 
+## 🌐 Live Demo
+
+[View Amazon UI Clone](https://satkaran-singh.github.io/Amazon-UI-Clone/)
+
 ## 📸 Screenshots
 
 ### Homepage
@@ -61,7 +65,7 @@ Amazon/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_REPOSITORY_URL
+   git clone https://github.com Satkaran-Singh/Amazon-UI-Clone.git
    ```
 
 2. Open the project folder.
